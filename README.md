@@ -87,13 +87,3 @@ Data Source: FlowerAura customer reviews
 
 ---
 
-## 🚀 Future Scope  
-```
-- Expand to multiple FlowerAura products
-- Use advanced NLP (VADER, BERT) for deeper insights
-- Deploy interactive dashboard (Streamlit / Power BI)
-```
-
----
-
-✨ This project delivers **actionable insights** for improving customer experience & driving growth at **FlowerAura**.  
